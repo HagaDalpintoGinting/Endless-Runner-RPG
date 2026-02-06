@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E1E"
+    android:fillViewport="true"
+    tools:context=".ui.ShopActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="UPGRADE SHOP"
+            android:textSize="36sp"
+            android:textStyle="bold"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Coins Display -->
+        <TextView
+            android:id="@+id/coinsText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Coins: 0"
+            android:textSize="24sp"
+            android:textColor="#FFD700"
+            android:gravity="center"
+            android:layout_marginBottom="30dp" />
+
+        <!-- Health Upgrade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E2E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="❤️ HEALTH"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#E74C3C" />
+
+            <TextView
+                android:id="@+id/healthLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Level 1 - Max HP: 3"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/healthCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cost: 100 coins"
+                android:textSize="14sp"
+                android:textColor="#FFD700"
+                android:layout_marginTop="5dp" />
+
+            <Button
+                android:id="@+id/healthUpgradeBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UPGRADE"
+                android:backgroundTint="#E74C3C"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Attack Upgrade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E2E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚔️ ATTACK"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#F39C12" />
+
+            <TextView
+                android:id="@+id/attackLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Level 1 - Attack Power: 10"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/attackCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cost: 100 coins"
+                android:textSize="14sp"
+                android:textColor="#FFD700"
+                android:layout_marginTop="5dp" />
+
+            <Button
+                android:id="@+id/attackUpgradeBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UPGRADE"
+                android:backgroundTint="#F39C12"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Defense Upgrade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E2E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🛡️ DEFENSE"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#3498DB" />
+
+            <TextView
+                android:id="@+id/defenseLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Level 1 - Defense: 5"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/defenseCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cost: 100 coins"
+                android:textSize="14sp"
+                android:textColor="#FFD700"
+                android:layout_marginTop="5dp" />
+
+            <Button
+                android:id="@+id/defenseUpgradeBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UPGRADE"
+                android:backgroundTint="#3498DB"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Speed Upgrade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E2E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="⚡ SPEED"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#2ECC71" />
+
+            <TextView
+                android:id="@+id/speedLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Level 1 - Run Speed: +0"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/speedCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cost: 100 coins"
+                android:textSize="14sp"
+                android:textColor="#FFD700"
+                android:layout_marginTop="5dp" />
+
+            <Button
+                android:id="@+id/speedUpgradeBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UPGRADE"
+                android:backgroundTint="#2ECC71"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Jump Upgrade -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#2E2E2E"
+            android:padding="15dp"
+            android:layout_marginBottom="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🦘 JUMP"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#9B59B6" />
+
+            <TextView
+                android:id="@+id/jumpLevel"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Level 1 - Single Jump"
+                android:textSize="16sp"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="5dp" />
+
+            <TextView
+                android:id="@+id/jumpCost"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Cost: 100 coins"
+                android:textSize="14sp"
+                android:textColor="#FFD700"
+                android:layout_marginTop="5dp" />
+
+            <Button
+                android:id="@+id/jumpUpgradeBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="UPGRADE"
+                android:backgroundTint="#9B59B6"
+                android:textColor="@android:color/white"
+                android:layout_marginTop="10dp" />
+        </LinearLayout>
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/backBtn"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK TO GAME"
+            android:textSize="18sp"
+            android:backgroundTint="#95A5A6"
+            android:textColor="@android:color/white"
+            android:layout_marginTop="20dp" />
+
+    </LinearLayout>
+
+</ScrollView>

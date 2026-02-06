@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Endless Runner RPG</string>
+
+    <!-- Game UI -->
+    <string name="score">Score: %1$d</string>
+    <string name="distance">Distance: %1$dm</string>
+    <string name="coins">Coins: %1$d</string>
+    <string name="game_over">GAME OVER</string>
+    <string name="paused">PAUSED</string>
+    <string name="tap_to_start">TAP TO START</string>
+    <string name="tap_to_restart">TAP TO RESTART</string>
+
+    <!-- Shop -->
+    <string name="shop_title">UPGRADE SHOP</string>
+    <string name="health">HEALTH</string>
+    <string name="attack">ATTACK</string>
+    <string name="defense">DEFENSE</string>
+    <string name="speed">SPEED</string>
+    <string name="jump">JUMP</string>
+    <string name="upgrade">UPGRADE</string>
+    <string name="max_level">MAX LEVEL</string>
+    <string name="cost">Cost: %1$d coins</string>
+    <string name="back_to_game">BACK TO GAME</string>
+
+    <!-- Boss -->
+    <string name="boss_fight">BOSS FIGHT!</string>
+</resources>
